@@ -60,7 +60,7 @@ src/
 ## Notes
 
 - Data comes from the public GitHub REST API, so unauthenticated requests are subject to GitHub's rate limits.
-- Forked repos are excluded from the analysis.
+- Forked repos are excluded from score analysis.
 
 ## License
 
