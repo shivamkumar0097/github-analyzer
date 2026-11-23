@@ -6,7 +6,7 @@ Built with React 19 and Vite, powered by the public GitHub REST API.
 
 ## Features
 
-- **Developer score** - a 0-100 score weighted from repos, stars, forks, followers, and gists, with a rank (Beginner / Active / Intermediate / Pro).
+- **Developer score** - a 0-100 score weighted from repos, stars, forks, followers, and gists, along with a rank (Beginner / Active / Intermediate / Pro).
 - **Profile overview** - avatar, bio, location, followers, and other public stats in one view.
 - **Language breakdown** - visual chart of the languages used across the account's repositories.
 - **Repo insights** - top repositories ranked so the best work stands out.
