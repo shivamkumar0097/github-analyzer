@@ -45,7 +45,7 @@ The score is calculated from public profile data:
 score = repos * 2 + followers * 0.5 + stars * 0.3 + gists + forks * 0.1
 ```
 
-It is capped at 100.
+The final value is capped at 100.
 
 ## Project Structure
 
