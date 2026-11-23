@@ -2,7 +2,7 @@
 
 A fast, no-sign-in web app that turns any GitHub username into a clear developer profile. Enter a handle and instantly get a weighted developer score, language breakdown, and a ranked view of their best repositories.
 
-Built with React 19 + Vite, powered by the public GitHub REST API.
+Built with React 19 and Vite, powered by the public GitHub REST API.
 
 ## Features
 
