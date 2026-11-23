@@ -66,4 +66,4 @@ src/
 
 ## License
 
-MIT
+MIT License
