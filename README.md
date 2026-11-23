@@ -28,7 +28,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL shown in the terminal, then enter any GitHub username.
+Open the local URL shown in the terminal, then enter any public GitHub username.
 
 ### Build for production
 
