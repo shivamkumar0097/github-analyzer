@@ -12,7 +12,7 @@ Built with React 19 and Vite, powered by the public GitHub REST API.
 - **Repo insights** - top repositories ranked so the best work stands out.
 - **Shareable results** - the username is stored in the URL (`?user=name`), so you can bookmark or share any profile.
 - **Polished UX** - loading skeletons, friendly error states for missing users and rate limits, and a responsive, dark-themed UI.
-- **No sign-in** - everything runs in the browser with the public API.
+- **No sign-in** - everything runs client-side in the browser with the public API.
 
 ## Tech Stack
 
