@@ -20,6 +20,7 @@ Built with React 19 and Vite, powered by the public GitHub REST API.
 - Vite
 - ESLint
 - GitHub REST API
+- No backend required
 
 ## Getting Started
 
