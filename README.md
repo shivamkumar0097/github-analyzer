@@ -64,6 +64,10 @@ src/
 - Results are computed entirely in your browser.
 - Forked repos are excluded from score analysis.
 
+## Contributing
+
+Found a bug or have an idea to make the profile insights better? Open an issue or send a pull request with a short description of the change.
+
 ## License
 
 MIT License
