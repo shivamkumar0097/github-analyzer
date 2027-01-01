@@ -38,6 +38,10 @@ npm run build
 npm run preview
 ```
 
+### Deploying
+
+`npm run build` outputs a static site to `dist/`, which can be hosted on any static provider such as Netlify, Vercel, or GitHub Pages.
+
 ## How the Score Works
 
 The score is calculated from public profile data:
